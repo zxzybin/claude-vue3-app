@@ -12,31 +12,15 @@ export interface ApiItem {
   url: string
 }
 
-export interface ApiListParams {
+export function getApiList(params: {
   page: number
   pageSize: number
-  category?: string
-  keyword?: string
+  category: string
+  keyword: string
+}) {
+  return request.get('/apis', { params })
 }
 
-export interface ApiListResponse {
-  code: number
-  message: string
-  data: {
-    list: ApiItem[]
-    total: number
-    page: number
-    pageSize: number
-    totalPages: number
-  }
-}
-
-// 获取 API 列表
-export const getApiList = (params: ApiListParams) => {
-  return request.get<any, ApiListResponse>('/apis', { params })
-}
-
-// 获取分类列表
-export const getCategories = () => {
-  return request.get<any, { code: number; message: string; data: string[] }>('/categories')
+export function getCategories() {
+  return request.get('/categories')
 }

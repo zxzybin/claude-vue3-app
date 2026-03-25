@@ -6,15 +6,19 @@ const request = axios.create({
   timeout: 10000
 })
 
-// 响应拦截器
+// 响应拦截器：直接返回 data，绕过 AxiosResponse 包装
 request.interceptors.response.use(
-  (response) => {
-    return response.data
-  },
+  (response) => response.data,
   (error) => {
     console.error('请求错误:', error)
     return Promise.reject(error)
   }
 )
 
-export default request
+// 覆盖类型，让调用方拿到 any 而非 AxiosResponse
+const typedRequest = request as unknown as {
+  get(url: string, config?: object): Promise<any>
+  post(url: string, data?: unknown, config?: object): Promise<any>
+}
+
+export default typedRequest
