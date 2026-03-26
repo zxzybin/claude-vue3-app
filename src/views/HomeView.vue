@@ -6,18 +6,20 @@
       <div class="header-inner">
         <div class="eyebrow">● Developer Resources</div>
         <h1>200个免费API接口大全</h1>
-        <p class="subtitle">
-          精选市面上常用的免费开放接口，涵盖天气、地图、金融、AI等多个领域，助力开发者快速构建应用。
-        </p>
-        <div class="stats-bar">
-          <div class="stat">
-            <span class="stat-num">200</span><span class="stat-label">接口数量</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">15</span><span class="stat-label">分类</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">100%</span><span class="stat-label">免费可用</span>
+        <div class="subtitle-stats-row">
+          <p class="subtitle">
+            精选市面上常用的免费开放接口，涵盖天气、地图、金融、AI等多个领域，助力开发者快速构建应用。
+          </p>
+          <div class="stats-bar">
+            <div class="stat">
+              <span class="stat-num">200</span><span class="stat-label">接口数量</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">15</span><span class="stat-label">分类</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span><span class="stat-label">免费可用</span>
+            </div>
           </div>
         </div>
       </div>
@@ -98,7 +100,6 @@
           :total="total"
           :page-size="pageSize"
           :show-size-changer="false"
-          show-quick-jumper
           :show-total="(t: number) => `共 ${t} 个接口`"
           @change="onPageChange"
         />
@@ -184,8 +185,11 @@ onMounted(() => {
 
 <style scoped>
 .page-wrapper {
-  background: #0a0a0f;
-  color: #e8e8f0;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  transition:
+    background 0.3s,
+    color 0.3s;
   font-family: 'Noto Sans SC', sans-serif;
   font-size: 14px;
   line-height: 1.6;
@@ -206,7 +210,7 @@ header {
   position: relative;
   z-index: 1;
   padding: 60px 40px 40px;
-  border-bottom: 1px solid #2a2a3d;
+  border-bottom: 1px solid var(--border);
   background: linear-gradient(135deg, rgba(124, 106, 255, 0.08) 0%, transparent 60%);
   overflow: hidden;
 }
@@ -235,7 +239,7 @@ header::after {
   font-size: 11px;
   letter-spacing: 4px;
   text-transform: uppercase;
-  color: #7c6aff;
+  color: var(--accent);
   margin-bottom: 16px;
 }
 
@@ -245,25 +249,40 @@ h1 {
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -2px;
-  background: linear-gradient(135deg, #e8e8f0 0%, #7c6aff 60%, #ff6a9e 100%);
+  background: linear-gradient(
+    135deg,
+    var(--text-primary) 0%,
+    var(--accent) 60%,
+    var(--accent-pink) 100%
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   margin-bottom: 16px;
 }
 
+.subtitle-stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
 .subtitle {
-  color: #6b6b88;
+  color: var(--text-muted);
   font-size: 15px;
   max-width: 500px;
+  flex: 1;
+  margin: 0;
 }
 
 .stats-bar {
   display: flex;
   gap: 40px;
-  margin-top: 32px;
-  padding-top: 32px;
-  border-top: 1px solid #2a2a3d;
+  flex-shrink: 0;
 }
 
 .stat {
@@ -276,24 +295,27 @@ h1 {
   font-family: 'Syne', sans-serif;
   font-size: 28px;
   font-weight: 700;
-  color: #7c6aff;
+  color: var(--accent);
 }
 
 .stat-label {
   font-size: 11px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 
 .controls {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(10, 10, 15, 0.95);
+  background: var(--bg-controls);
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid #2a2a3d;
+  border-bottom: 1px solid var(--border);
   padding: 16px 40px;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
 }
 
 .controls-inner {
@@ -317,17 +339,17 @@ h1 {
   left: 14px;
   top: 50%;
   transform: translateY(-50%);
-  color: #6b6b88;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
 input[type='search'] {
   width: 100%;
-  background: #12121a;
-  border: 1px solid #2a2a3d;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 9px 14px 9px 38px;
-  color: #e8e8f0;
+  color: var(--text-primary);
   font-family: 'Noto Sans SC', sans-serif;
   font-size: 13px;
   outline: none;
@@ -335,10 +357,10 @@ input[type='search'] {
 }
 
 input[type='search']::placeholder {
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 input[type='search']:focus {
-  border-color: #7c6aff;
+  border-color: var(--accent);
 }
 
 .filters {
@@ -350,9 +372,9 @@ input[type='search']:focus {
 .filter-btn {
   padding: 7px 16px;
   border-radius: 6px;
-  border: 1px solid #2a2a3d;
+  border: 1px solid var(--border);
   background: transparent;
-  color: #6b6b88;
+  color: var(--text-muted);
   font-family: 'Noto Sans SC', sans-serif;
   font-size: 12px;
   cursor: pointer;
@@ -361,12 +383,12 @@ input[type='search']:focus {
 }
 
 .filter-btn:hover {
-  border-color: #7c6aff;
-  color: #7c6aff;
+  border-color: var(--accent);
+  color: var(--accent);
 }
 .filter-btn.active {
-  background: #7c6aff;
-  border-color: #7c6aff;
+  background: var(--accent);
+  border-color: var(--accent);
   color: #fff;
 }
 
@@ -374,11 +396,11 @@ input[type='search']:focus {
   margin-left: auto;
   font-family: 'Syne', sans-serif;
   font-size: 13px;
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 
 .count-badge span {
-  color: #7c6aff;
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -397,8 +419,8 @@ main {
 }
 
 .card {
-  background: #12121a;
-  border: 1px solid #2a2a3d;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 20px;
   cursor: pointer;
@@ -423,14 +445,14 @@ main {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #7c6aff, #ff6a9e);
+  background: linear-gradient(135deg, var(--accent), var(--accent-pink));
   opacity: 0;
   transition: opacity 0.3s;
   border-radius: 12px;
 }
 
 .card:hover {
-  border-color: #7c6aff;
+  border-color: var(--accent);
   transform: translateY(-3px);
   box-shadow: 0 12px 40px rgba(124, 106, 255, 0.2);
 }
@@ -455,7 +477,7 @@ main {
   justify-content: center;
   font-size: 18px;
   flex-shrink: 0;
-  background: #1a1a26;
+  background: var(--bg-base);
 }
 
 .card-num {
@@ -465,7 +487,7 @@ main {
   font-family: 'Syne', sans-serif;
   font-size: 11px;
   font-weight: 700;
-  color: #6b6b88;
+  color: var(--text-muted);
   letter-spacing: 1px;
 }
 
@@ -473,20 +495,20 @@ main {
   font-family: 'Syne', sans-serif;
   font-size: 15px;
   font-weight: 700;
-  color: #e8e8f0;
+  color: var(--text-primary);
   line-height: 1.3;
   margin-bottom: 2px;
 }
 
 .card-en {
   font-size: 11px;
-  color: #6b6b88;
+  color: var(--text-muted);
   letter-spacing: 0.5px;
 }
 
 .card-desc {
   font-size: 13px;
-  color: #9999b8;
+  color: var(--text-secondary);
   line-height: 1.6;
   margin-bottom: 14px;
   position: relative;
@@ -509,13 +531,13 @@ main {
   font-weight: 500;
   letter-spacing: 0.5px;
   background: rgba(124, 106, 255, 0.12);
-  color: #7c6aff;
+  color: var(--accent);
   border: 1px solid rgba(124, 106, 255, 0.2);
 }
 
 .tag.auth {
   background: rgba(255, 106, 158, 0.08);
-  color: #ff6a9e;
+  color: var(--accent-pink);
   border-color: rgba(255, 106, 158, 0.2);
 }
 .tag.noauth {
@@ -542,7 +564,7 @@ main {
   grid-column: 1/-1;
   text-align: center;
   padding: 80px 40px;
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 
 .no-results .big {
@@ -554,8 +576,8 @@ main {
 .loading-spinner {
   width: 40px;
   height: 40px;
-  border: 3px solid #2a2a3d;
-  border-top-color: #7c6aff;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   margin: 0 auto;
@@ -577,30 +599,30 @@ main {
   font-family: 'Noto Sans SC', sans-serif;
 }
 :deep(.ant-pagination .ant-pagination-item) {
-  background: #12121a;
-  border-color: #2a2a3d;
+  background: var(--bg-card);
+  border-color: var(--border);
 }
 :deep(.ant-pagination .ant-pagination-item a) {
-  color: #9999b8;
+  color: var(--text-secondary);
 }
 :deep(.ant-pagination .ant-pagination-item:hover),
 :deep(.ant-pagination .ant-pagination-item-active) {
-  border-color: #7c6aff !important;
+  border-color: var(--accent) !important;
 }
 :deep(.ant-pagination .ant-pagination-item-active a),
 :deep(.ant-pagination .ant-pagination-item:hover a) {
-  color: #7c6aff;
+  color: var(--accent);
 }
 :deep(.ant-pagination .ant-pagination-prev button),
 :deep(.ant-pagination .ant-pagination-next button) {
-  background: #12121a;
-  border-color: #2a2a3d;
-  color: #9999b8;
+  background: var(--bg-card);
+  border-color: var(--border);
+  color: var(--text-secondary);
 }
 :deep(.ant-pagination .ant-pagination-prev:hover button),
 :deep(.ant-pagination .ant-pagination-next:hover button) {
-  border-color: #7c6aff;
-  color: #7c6aff;
+  border-color: var(--accent);
+  color: var(--accent);
 }
 :deep(
   .ant-pagination
@@ -614,32 +636,32 @@ main {
     .ant-pagination-item-container
     .ant-pagination-item-ellipsis
 ) {
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 :deep(.ant-pagination .ant-pagination-jump-prev:hover .ant-pagination-item-link-icon),
 :deep(.ant-pagination .ant-pagination-jump-next:hover .ant-pagination-item-link-icon) {
-  color: #7c6aff;
+  color: var(--accent);
 }
 :deep(.ant-pagination .ant-pagination-options .ant-select-selector) {
-  background: #12121a !important;
-  border-color: #2a2a3d !important;
-  color: #9999b8;
+  background: var(--bg-card) !important;
+  border-color: var(--border) !important;
+  color: var(--text-secondary);
 }
 :deep(.ant-pagination .ant-pagination-options-quick-jumper) {
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 :deep(.ant-pagination .ant-pagination-options-quick-jumper input) {
-  background: #12121a;
-  border-color: #2a2a3d;
-  color: #e8e8f0;
+  background: var(--bg-card);
+  border-color: var(--border);
+  color: var(--text-primary);
 }
 :deep(.ant-pagination .ant-pagination-total-text) {
-  color: #6b6b88;
+  color: var(--text-muted);
 }
 
 /* antd spin 暗色适配 */
 :deep(.ant-spin-dot-item) {
-  background-color: #7c6aff;
+  background-color: var(--accent);
 }
 
 footer {
@@ -647,8 +669,8 @@ footer {
   z-index: 1;
   text-align: center;
   padding: 32px;
-  border-top: 1px solid #2a2a3d;
-  color: #6b6b88;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
   font-size: 12px;
   letter-spacing: 1px;
 }

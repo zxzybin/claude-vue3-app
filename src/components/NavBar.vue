@@ -15,13 +15,25 @@
           <span>视频平台</span>
         </RouterLink>
       </div>
+      <button
+        class="theme-toggle"
+        @click="themeStore.toggle()"
+        :title="isDark ? '切换亮色' : '切换暗色'"
+      >
+        <span>{{ isDark ? '☀️' : '🌙' }}</span>
+      </button>
     </div>
   </nav>
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
+import { useThemeStore } from '@/stores/theme'
+
 const route = useRoute()
+const themeStore = useThemeStore()
+const isDark = computed(() => themeStore.theme === 'dark')
 </script>
 
 <style scoped>
@@ -29,12 +41,15 @@ const route = useRoute()
   position: sticky;
   top: 0;
   z-index: 200;
-  background: rgba(8, 8, 13, 0.96);
+  background: var(--bg-nav);
   backdrop-filter: blur(24px);
-  border-bottom: 1px solid #1e1e2e;
+  border-bottom: 1px solid var(--border-nav);
   height: 56px;
   display: flex;
   align-items: center;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
 }
 
 .nav-inner {
@@ -56,7 +71,7 @@ const route = useRoute()
 }
 
 .brand-dot {
-  color: #7c6aff;
+  color: var(--accent);
   font-size: 14px;
   animation: pulse 2s ease-in-out infinite;
 }
@@ -76,7 +91,7 @@ const route = useRoute()
   font-size: 16px;
   font-weight: 800;
   letter-spacing: 1px;
-  background: linear-gradient(90deg, #7c6aff, #ff6a9e);
+  background: linear-gradient(90deg, var(--accent), var(--accent-pink));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -97,7 +112,7 @@ const route = useRoute()
   font-family: 'Noto Sans SC', sans-serif;
   font-size: 13px;
   font-weight: 500;
-  color: #6b6b88;
+  color: var(--text-muted);
   text-decoration: none;
   transition: all 0.2s ease;
   border: 1px solid transparent;
@@ -105,13 +120,13 @@ const route = useRoute()
 }
 
 .nav-item:hover {
-  color: #c8c8e0;
-  background: rgba(255, 255, 255, 0.04);
-  border-color: #2a2a3d;
+  color: var(--text-primary);
+  background: rgba(124, 106, 255, 0.06);
+  border-color: var(--border);
 }
 
 .nav-item.active {
-  color: #e8e8f0;
+  color: var(--text-primary);
   background: rgba(124, 106, 255, 0.1);
   border-color: rgba(124, 106, 255, 0.25);
 }
@@ -119,6 +134,27 @@ const route = useRoute()
 .nav-icon {
   font-size: 14px;
   line-height: 1;
+}
+
+.theme-toggle {
+  margin-left: auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  background: rgba(124, 106, 255, 0.08);
 }
 
 @media (max-width: 600px) {

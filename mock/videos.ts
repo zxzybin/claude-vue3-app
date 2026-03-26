@@ -103,7 +103,6 @@ const videosData = [
     region: '国内',
     url: 'https://www.wasu.cn'
   },
-
   // ── 综合视频（海外）──
   {
     id: 11,
@@ -165,7 +164,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.veoh.com'
   },
-
   // ── 短视频 ──
   {
     id: 17,
@@ -247,7 +245,6 @@ const videosData = [
     region: '海外',
     url: 'https://likee.video'
   },
-
   // ── 流媒体/OTT ──
   {
     id: 25,
@@ -349,7 +346,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.funimation.com'
   },
-
   // ── 动漫 ──
   {
     id: 35,
@@ -411,7 +407,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.nicovideo.jp'
   },
-
   // ── 教育/学习 ──
   {
     id: 41,
@@ -513,7 +508,6 @@ const videosData = [
     region: '海外',
     url: 'https://ocw.mit.edu'
   },
-
   // ── 直播 ──
   {
     id: 51,
@@ -595,7 +589,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.facebook.com/gaming'
   },
-
   // ── 体育 ──
   {
     id: 59,
@@ -657,7 +650,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.flosports.tv'
   },
-
   // ── 新闻/纪录片 ──
   {
     id: 65,
@@ -739,7 +731,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.pbs.org/video'
   },
-
   // ── 音乐视频 ──
   {
     id: 73,
@@ -801,7 +792,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.mtv.com/video'
   },
-
   // ── 儿童 ──
   {
     id: 79,
@@ -863,7 +853,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.disneyplus.com/brand/disney-junior'
   },
-
   // ── 电影/艺术 ──
   {
     id: 85,
@@ -905,7 +894,6 @@ const videosData = [
     region: '海外',
     url: 'https://pluto.tv'
   },
-
   // ── 科技/创作 ──
   {
     id: 89,
@@ -957,7 +945,6 @@ const videosData = [
     region: '国内',
     url: 'https://member.bilibili.com'
   },
-
   // ── 免费电视 ──
   {
     id: 94,
@@ -1009,7 +996,6 @@ const videosData = [
     region: '国内',
     url: 'https://www.gdtv.com.cn'
   },
-
   // ── 旅行/美食 ──
   {
     id: 99,
@@ -1061,7 +1047,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.foodnetwork.com/videos'
   },
-
   // ── VR/360° ──
   {
     id: 104,
@@ -1093,7 +1078,6 @@ const videosData = [
     region: '海外',
     url: 'https://www.meta.com/experiences/oculus-tv'
   },
-
   // ── 垂直/特色 ──
   {
     id: 107,
@@ -1134,6 +1118,1024 @@ const videosData = [
     cat: '垂直/特色',
     region: '海外',
     url: 'https://www.failarmy.com'
+  },
+  // ── 新增100个 ──
+  // 综合视频（国内）
+  {
+    id: 111,
+    icon: '🎦',
+    name: '哔哩哔哩番剧',
+    en: 'bilibili.com/anime',
+    desc: 'B站番剧区，正版日漫、国产动画及独家引进内容，弹幕氛围浓厚。',
+    cat: '综合视频',
+    region: '国内',
+    url: 'https://www.bilibili.com/anime'
+  },
+  {
+    id: 112,
+    icon: '🌺',
+    name: '咪咕视频',
+    en: 'migu.cn',
+    desc: '中国移动旗下视频平台，体育赛事版权丰富，5G超高清直播领先。',
+    cat: '综合视频',
+    region: '国内',
+    url: 'https://www.migu.cn'
+  },
+  {
+    id: 113,
+    icon: '🎯',
+    name: '西瓜视频',
+    en: 'ixigua.com',
+    desc: '字节跳动旗下中长视频平台，知识、纪录片、影视内容丰富，创作者生态活跃。',
+    cat: '综合视频',
+    region: '国内',
+    url: 'https://www.ixigua.com'
+  },
+  {
+    id: 114,
+    icon: '🔶',
+    name: '好看视频',
+    en: 'haokan.baidu.com',
+    desc: '百度旗下视频平台，依托百度搜索流量，涵盖资讯、娱乐、知识等内容。',
+    cat: '综合视频',
+    region: '国内',
+    url: 'https://haokan.baidu.com'
+  },
+  {
+    id: 115,
+    icon: '🎋',
+    name: '竹子视频',
+    en: 'zhuzivideo.com',
+    desc: '专注高品质原创内容的视频平台，纪录片及人文类内容见长。',
+    cat: '综合视频',
+    region: '国内',
+    url: 'https://www.zhuzivideo.com'
+  },
+  // 综合视频（海外）
+  {
+    id: 116,
+    icon: '🇰🇷',
+    name: 'Naver TV',
+    en: 'tv.naver.com',
+    desc: '韩国最大门户Naver旗下视频平台，韩剧、综艺、K-pop内容丰富。',
+    cat: '综合视频',
+    region: '海外',
+    url: 'https://tv.naver.com'
+  },
+  {
+    id: 117,
+    icon: '🇯🇵',
+    name: 'AbemaTV',
+    en: 'abema.tv',
+    desc: '日本网络电视平台，提供新闻、动漫、体育等多频道免费直播与点播。',
+    cat: '综合视频',
+    region: '海外',
+    url: 'https://abema.tv'
+  },
+  {
+    id: 118,
+    icon: '🇮🇳',
+    name: 'Hotstar',
+    en: 'hotstar.com',
+    desc: '印度最大流媒体平台，板球赛事、宝莱坞电影及迪士尼内容，用户超5亿。',
+    cat: '综合视频',
+    region: '海外',
+    url: 'https://www.hotstar.com'
+  },
+  {
+    id: 119,
+    icon: '🇧🇷',
+    name: 'Globoplay',
+    en: 'globoplay.globo.com',
+    desc: '巴西最大媒体集团Globo旗下流媒体，葡语内容最全，覆盖拉美市场。',
+    cat: '综合视频',
+    region: '海外',
+    url: 'https://globoplay.globo.com'
+  },
+  {
+    id: 120,
+    icon: '🇷🇺',
+    name: 'Rutube',
+    en: 'rutube.ru',
+    desc: '俄罗斯本土视频平台，国内新闻、娱乐及教育内容，近年用户快速增长。',
+    cat: '综合视频',
+    region: '海外',
+    url: 'https://rutube.ru'
+  },
+  // 短视频（新增）
+  {
+    id: 121,
+    icon: '🎬',
+    name: '视频号',
+    en: 'channels.weixin.qq.com',
+    desc: '微信旗下短视频平台，依托微信12亿用户，社交裂变传播能力极强。',
+    cat: '短视频',
+    region: '国内',
+    url: 'https://channels.weixin.qq.com'
+  },
+  {
+    id: 122,
+    icon: '🌿',
+    name: '小红书视频',
+    en: 'xiaohongshu.com',
+    desc: '小红书平台的视频内容，生活方式、美妆、旅行vlog，女性用户为主。',
+    cat: '短视频',
+    region: '国内',
+    url: 'https://www.xiaohongshu.com'
+  },
+  {
+    id: 123,
+    icon: '🎠',
+    name: '皮皮虾',
+    en: 'pipix.com',
+    desc: '字节跳动旗下搞笑内容社区，沙雕视频、表情包及趣味内容聚集地。',
+    cat: '短视频',
+    region: '国内',
+    url: 'https://www.pipix.com'
+  },
+  {
+    id: 124,
+    icon: '🐦',
+    name: 'X (Twitter) Video',
+    en: 'x.com',
+    desc: 'X平台的视频内容，新闻事件第一现场，创作者短视频及直播功能。',
+    cat: '短视频',
+    region: '海外',
+    url: 'https://x.com'
+  },
+  {
+    id: 125,
+    icon: '📌',
+    name: 'Pinterest Video',
+    en: 'pinterest.com',
+    desc: 'Pinterest平台的视频Pin功能，创意灵感、DIY教程及生活方式短视频。',
+    cat: '短视频',
+    region: '海外',
+    url: 'https://www.pinterest.com'
+  },
+  {
+    id: 126,
+    icon: '🎵',
+    name: 'Byte',
+    en: 'byte.co',
+    desc: '6秒循环短视频平台，Vine创始人打造，创意内容社区，艺术氛围浓厚。',
+    cat: '短视频',
+    region: '海外',
+    url: 'https://byte.co'
+  },
+  // 流媒体/OTT（新增）
+  {
+    id: 127,
+    icon: '🇰🇷',
+    name: 'Wavve',
+    en: 'wavve.com',
+    desc: '韩国三大广播公司联合打造的流媒体，韩剧、综艺、新闻内容最全。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://www.wavve.com'
+  },
+  {
+    id: 128,
+    icon: '🇰🇷',
+    name: 'Watcha',
+    en: 'watcha.com',
+    desc: '韩国订阅制流媒体，以个性化推荐算法著称，韩剧及海外内容丰富。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://watcha.com'
+  },
+  {
+    id: 129,
+    icon: '🇯🇵',
+    name: 'U-NEXT',
+    en: 'unext.jp',
+    desc: '日本最大订阅制视频平台，动漫、电影、电视剧及成人内容，内容量第一。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://video.unext.jp'
+  },
+  {
+    id: 130,
+    icon: '🇯🇵',
+    name: 'dTV',
+    en: 'video.dmkt-sp.jp',
+    desc: 'NTT Docomo旗下流媒体，日本电视剧、动漫及音乐视频，月费低廉。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://video.dmkt-sp.jp'
+  },
+  {
+    id: 131,
+    icon: '🇬🇧',
+    name: 'ITVX',
+    en: 'itv.com',
+    desc: '英国ITV电视台流媒体平台，英剧、真人秀及新闻节目，部分内容免费。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://www.itv.com'
+  },
+  {
+    id: 132,
+    icon: '🇦🇺',
+    name: 'Stan',
+    en: 'stan.com.au',
+    desc: '澳大利亚本土流媒体，好莱坞大片、澳剧及体育内容，本地化运营出色。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://www.stan.com.au'
+  },
+  {
+    id: 133,
+    icon: '🇨🇦',
+    name: 'Crave',
+    en: 'crave.ca',
+    desc: '加拿大Bell Media旗下流媒体，HBO内容、Showtime剧集及加拿大本土节目。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://www.crave.ca'
+  },
+  {
+    id: 134,
+    icon: '🌍',
+    name: 'Shahid',
+    en: 'shahid.net',
+    desc: '中东最大阿拉伯语流媒体平台，MBC集团旗下，覆盖22个阿拉伯国家。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://shahid.net'
+  },
+  {
+    id: 135,
+    icon: '🇮🇳',
+    name: 'ZEE5',
+    en: 'zee5.com',
+    desc: '印度ZEE娱乐旗下流媒体，支持12种印度语言，宝莱坞及地区内容丰富。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://www.zee5.com'
+  },
+  {
+    id: 136,
+    icon: '🇮🇳',
+    name: 'SonyLIV',
+    en: 'sonyliv.com',
+    desc: '索尼印度旗下流媒体，板球、摔跤等体育赛事及索尼电视剧内容。',
+    cat: '流媒体/OTT',
+    region: '海外',
+    url: 'https://www.sonyliv.com'
+  },
+  // 动漫（新增）
+  {
+    id: 137,
+    icon: '🌙',
+    name: '爱奇艺动漫',
+    en: 'iqiyi.com/anime',
+    desc: '爱奇艺动漫专区，正版日漫、国产动画及独家引进内容，资源丰富。',
+    cat: '动漫',
+    region: '国内',
+    url: 'https://www.iqiyi.com/anime'
+  },
+  {
+    id: 138,
+    icon: '🎌',
+    name: '腾讯动漫',
+    en: 'ac.qq.com',
+    desc: '腾讯旗下动漫平台，国漫、日漫正版资源，与腾讯视频深度整合。',
+    cat: '动漫',
+    region: '国内',
+    url: 'https://ac.qq.com'
+  },
+  {
+    id: 139,
+    icon: '🌸',
+    name: '优酷动漫',
+    en: 'youku.com/anime',
+    desc: '优酷动漫专区，正版日漫及国产动画，阿里大文娱生态内容支撑。',
+    cat: '动漫',
+    region: '国内',
+    url: 'https://www.youku.com/category/show/type_anime'
+  },
+  {
+    id: 140,
+    icon: '🎏',
+    name: 'Anime-Planet',
+    en: 'anime-planet.com',
+    desc: '全球动漫数据库与推荐平台，收录4万+动漫，支持合法在线观看链接。',
+    cat: '动漫',
+    region: '海外',
+    url: 'https://www.anime-planet.com'
+  },
+  {
+    id: 141,
+    icon: '🗡️',
+    name: 'RetroCrush',
+    en: 'retrocrush.tv',
+    desc: '专注经典老番的免费动漫流媒体，80-90年代日本动画宝库，广告支持。',
+    cat: '动漫',
+    region: '海外',
+    url: 'https://www.retrocrush.tv'
+  },
+  {
+    id: 142,
+    icon: '🎐',
+    name: 'Tubi Anime',
+    en: 'tubitv.com/category/anime',
+    desc: 'Tubi平台动漫专区，大量免费正版动漫，无需订阅广告支持观看。',
+    cat: '动漫',
+    region: '海外',
+    url: 'https://tubitv.com/category/anime'
+  },
+  // 教育/学习（新增）
+  {
+    id: 143,
+    icon: '🏛️',
+    name: '超星学习通',
+    en: 'chaoxing.com',
+    desc: '国内高校广泛使用的在线学习平台，课程视频、直播课及学习管理一体化。',
+    cat: '教育/学习',
+    region: '国内',
+    url: 'https://www.chaoxing.com'
+  },
+  {
+    id: 144,
+    icon: '📝',
+    name: '腾讯课堂',
+    en: 'ke.qq.com',
+    desc: '腾讯旗下职业技能学习平台，IT、设计、职场等课程，直播+录播双模式。',
+    cat: '教育/学习',
+    region: '国内',
+    url: 'https://ke.qq.com'
+  },
+  {
+    id: 145,
+    icon: '🎯',
+    name: '网易云课堂',
+    en: 'study.163.com',
+    desc: '网易旗下职业技能学习平台，IT编程、设计、运营等实用课程丰富。',
+    cat: '教育/学习',
+    region: '国内',
+    url: 'https://study.163.com'
+  },
+  {
+    id: 146,
+    icon: '🔬',
+    name: '慕课网',
+    en: 'imooc.com',
+    desc: '国内专注IT技术的在线学习平台，编程、大数据、AI等课程质量高。',
+    cat: '教育/学习',
+    region: '国内',
+    url: 'https://www.imooc.com'
+  },
+  {
+    id: 147,
+    icon: '🌱',
+    name: 'Pluralsight',
+    en: 'pluralsight.com',
+    desc: '面向技术人员的在线学习平台，软件开发、IT运维、数据科学课程专业。',
+    cat: '教育/学习',
+    region: '海外',
+    url: 'https://www.pluralsight.com'
+  },
+  {
+    id: 148,
+    icon: '💎',
+    name: 'MasterClass',
+    en: 'masterclass.com',
+    desc: '顶级大师授课平台，斯皮尔伯格教电影、科比教篮球，品质极高。',
+    cat: '教育/学习',
+    region: '海外',
+    url: 'https://www.masterclass.com'
+  },
+  {
+    id: 149,
+    icon: '🧠',
+    name: 'Brilliant',
+    en: 'brilliant.org',
+    desc: '互动式STEM学习平台，数学、科学、编程通过解题视频深度学习。',
+    cat: '教育/学习',
+    region: '海外',
+    url: 'https://brilliant.org'
+  },
+  {
+    id: 150,
+    icon: '🌐',
+    name: 'FutureLearn',
+    en: 'futurelearn.com',
+    desc: '英国开放大学旗下MOOC平台，全球顶尖大学课程，社交学习模式独特。',
+    cat: '教育/学习',
+    region: '海外',
+    url: 'https://www.futurelearn.com'
+  },
+  // 直播（新增）
+  {
+    id: 151,
+    icon: '🌊',
+    name: '花椒直播',
+    en: 'huajiao.com',
+    desc: '国内综合直播平台，才艺秀场、游戏、户外多元内容，互动功能丰富。',
+    cat: '直播',
+    region: '国内',
+    url: 'https://www.huajiao.com'
+  },
+  {
+    id: 152,
+    icon: '🎪',
+    name: 'NOW直播',
+    en: 'now.qq.com',
+    desc: '腾讯旗下综合直播平台，明星互动、游戏、才艺直播，与QQ深度整合。',
+    cat: '直播',
+    region: '国内',
+    url: 'https://now.qq.com'
+  },
+  {
+    id: 153,
+    icon: '🌙',
+    name: '陌陌直播',
+    en: 'immomo.com',
+    desc: '陌陌旗下直播平台，社交属性强，才艺秀场及互动直播内容丰富。',
+    cat: '直播',
+    region: '国内',
+    url: 'https://www.immomo.com'
+  },
+  {
+    id: 154,
+    icon: '🎭',
+    name: 'AfreecaTV',
+    en: 'afreecatv.com',
+    desc: '韩国最大直播平台，游戏、体育、娱乐内容，BJ（主播）文化发源地。',
+    cat: '直播',
+    region: '海外',
+    url: 'https://www.afreecatv.com'
+  },
+  {
+    id: 155,
+    icon: '🎮',
+    name: 'Nimo TV',
+    en: 'nimo.tv',
+    desc: '腾讯投资的东南亚游戏直播平台，覆盖印尼、泰国、巴西等新兴市场。',
+    cat: '直播',
+    region: '海外',
+    url: 'https://www.nimo.tv'
+  },
+  {
+    id: 156,
+    icon: '🔴',
+    name: 'Bigo Live',
+    en: 'bigo.tv',
+    desc: '新加坡直播平台，覆盖150+国家，才艺、游戏、社交直播，全球化运营。',
+    cat: '直播',
+    region: '海外',
+    url: 'https://www.bigo.tv'
+  },
+  // 体育（新增）
+  {
+    id: 157,
+    icon: '⚽',
+    name: '新浪体育',
+    en: 'sports.sina.com.cn',
+    desc: '新浪旗下体育视频平台，足球、篮球、网球等赛事视频及集锦。',
+    cat: '体育',
+    region: '国内',
+    url: 'https://sports.sina.com.cn/video'
+  },
+  {
+    id: 158,
+    icon: '🏊',
+    name: '咪咕体育',
+    en: 'migu.cn/sports',
+    desc: '中国移动旗下体育平台，世界杯、欧冠、CBA等顶级赛事独家直播。',
+    cat: '体育',
+    region: '国内',
+    url: 'https://www.migu.cn/sports'
+  },
+  {
+    id: 159,
+    icon: '🏈',
+    name: 'NFL+',
+    en: 'nfl.com',
+    desc: '美国橄榄球联盟官方流媒体，NFL全场比赛直播及点播，球迷必备。',
+    cat: '体育',
+    region: '海外',
+    url: 'https://www.nfl.com/plus'
+  },
+  {
+    id: 160,
+    icon: '🏀',
+    name: 'NBA League Pass',
+    en: 'nba.com',
+    desc: 'NBA官方直播订阅服务，全赛季所有比赛直播及回放，多语言解说。',
+    cat: '体育',
+    region: '海外',
+    url: 'https://www.nba.com/league-pass'
+  },
+  {
+    id: 161,
+    icon: '⚽',
+    name: 'UEFA.tv',
+    en: 'uefa.tv',
+    desc: '欧足联官方视频平台，欧冠、欧联杯精彩集锦及历史经典比赛免费观看。',
+    cat: '体育',
+    region: '海外',
+    url: 'https://www.uefa.tv'
+  },
+  {
+    id: 162,
+    icon: '🎾',
+    name: 'Tennis TV',
+    en: 'tennistv.com',
+    desc: 'ATP官方网球直播平台，全年巡回赛直播及点播，网球迷首选。',
+    cat: '体育',
+    region: '海外',
+    url: 'https://www.tennistv.com'
+  },
+  // 新闻/纪录片（新增）
+  {
+    id: 163,
+    icon: '📺',
+    name: '澎湃新闻视频',
+    en: 'thepaper.cn',
+    desc: '澎湃新闻旗下视频频道，深度调查报道及新闻纪录片，原创内容质量高。',
+    cat: '新闻/纪录片',
+    region: '国内',
+    url: 'https://www.thepaper.cn/video'
+  },
+  {
+    id: 164,
+    icon: '🎙️',
+    name: '观察者网视频',
+    en: 'guancha.cn',
+    desc: '观察者网旗下视频频道，国际时事评论及深度纪录片，视角独特。',
+    cat: '新闻/纪录片',
+    region: '国内',
+    url: 'https://www.guancha.cn/video'
+  },
+  {
+    id: 165,
+    icon: '🌍',
+    name: 'DW Documentary',
+    en: 'dw.com',
+    desc: '德国之声纪录片频道，全球政治、文化、科技深度纪录片，多语言版本。',
+    cat: '新闻/纪录片',
+    region: '海外',
+    url: 'https://www.dw.com/en/documentary'
+  },
+  {
+    id: 166,
+    icon: '🇫🇷',
+    name: 'Arte',
+    en: 'arte.tv',
+    desc: '法德联合文化电视台，欧洲顶级艺术纪录片、文化节目，免费在线观看。',
+    cat: '新闻/纪录片',
+    region: '海外',
+    url: 'https://www.arte.tv'
+  },
+  {
+    id: 167,
+    icon: '🌐',
+    name: 'Vice',
+    en: 'vice.com/video',
+    desc: '美国Vice媒体视频频道，深度调查报道、反叛文化纪录片，风格独特。',
+    cat: '新闻/纪录片',
+    region: '海外',
+    url: 'https://www.vice.com/en/video'
+  },
+  {
+    id: 168,
+    icon: '🦊',
+    name: 'Fox News Video',
+    en: 'foxnews.com/video',
+    desc: '美国福克斯新闻官网视频，保守派立场，美国政治及时事评论内容。',
+    cat: '新闻/纪录片',
+    region: '海外',
+    url: 'https://www.foxnews.com/video'
+  },
+  {
+    id: 169,
+    icon: '🌿',
+    name: 'CuriosityStream',
+    en: 'curiositystream.com',
+    desc: '专注科学、历史、自然纪录片的订阅平台，Discovery创始人打造。',
+    cat: '新闻/纪录片',
+    region: '海外',
+    url: 'https://curiositystream.com'
+  },
+  // 音乐视频（新增）
+  {
+    id: 170,
+    icon: '🎵',
+    name: '酷狗音乐视频',
+    en: 'kugou.com',
+    desc: '酷狗音乐旗下MV及演唱会视频，华语流行、粤语歌曲资源丰富。',
+    cat: '音乐视频',
+    region: '国内',
+    url: 'https://www.kugou.com/mv'
+  },
+  {
+    id: 171,
+    icon: '🎶',
+    name: '酷我音乐视频',
+    en: 'kuwo.cn',
+    desc: '酷我音乐旗下视频内容，正版MV及音乐现场，与酷狗同属腾讯音乐。',
+    cat: '音乐视频',
+    region: '国内',
+    url: 'https://www.kuwo.cn/mv'
+  },
+  {
+    id: 172,
+    icon: '🎸',
+    name: 'Apple Music Video',
+    en: 'music.apple.com',
+    desc: 'Apple Music平台的MV及音乐纪录片，独家内容与高品质音频深度整合。',
+    cat: '音乐视频',
+    region: '海外',
+    url: 'https://music.apple.com'
+  },
+  {
+    id: 173,
+    icon: '🎤',
+    name: 'Tidal Video',
+    en: 'tidal.com',
+    desc: 'Jay-Z创办的高品质音乐流媒体，独家MV、演唱会直播及音乐纪录片。',
+    cat: '音乐视频',
+    region: '海外',
+    url: 'https://tidal.com/videos'
+  },
+  {
+    id: 174,
+    icon: '🎹',
+    name: 'Pitchfork.tv',
+    en: 'pitchfork.com/tv',
+    desc: '权威音乐媒体Pitchfork的视频频道，独家现场演出、艺人专访及MV。',
+    cat: '音乐视频',
+    region: '海外',
+    url: 'https://pitchfork.com/tv'
+  },
+  // 儿童（新增）
+  {
+    id: 175,
+    icon: '🐼',
+    name: '爱奇艺少儿',
+    en: 'iqiyi.com/kids',
+    desc: '爱奇艺旗下儿童内容平台，国产动画、引进节目，家长管控功能完善。',
+    cat: '儿童',
+    region: '国内',
+    url: 'https://www.iqiyi.com/kids'
+  },
+  {
+    id: 176,
+    icon: '🦊',
+    name: '腾讯视频少儿',
+    en: 'v.qq.com/kids',
+    desc: '腾讯视频儿童专区，正版动画、益智节目，与QQ浏览器儿童模式联动。',
+    cat: '儿童',
+    region: '国内',
+    url: 'https://v.qq.com/kids'
+  },
+  {
+    id: 177,
+    icon: '🌈',
+    name: 'Cartoon Network',
+    en: 'cartoonnetwork.com',
+    desc: '美国卡通网络官网，探险时光、飞天小女警等经典动画，免费在线观看。',
+    cat: '儿童',
+    region: '海外',
+    url: 'https://www.cartoonnetwork.com/video'
+  },
+  {
+    id: 178,
+    icon: '🧸',
+    name: 'CBeebies',
+    en: 'bbc.co.uk/cbeebies',
+    desc: 'BBC旗下幼儿频道，英国高品质儿童节目，寓教于乐，家长口碑极佳。',
+    cat: '儿童',
+    region: '海外',
+    url: 'https://www.bbc.co.uk/cbeebies'
+  },
+  {
+    id: 179,
+    icon: '🎠',
+    name: 'Kidoodle.TV',
+    en: 'kidoodle.tv',
+    desc: '加拿大儿童安全流媒体，家长可完全管控内容，广告支持免费观看。',
+    cat: '儿童',
+    region: '海外',
+    url: 'https://kidoodle.tv'
+  },
+  // 电影/艺术（新增）
+  {
+    id: 180,
+    icon: '🎬',
+    name: '时光网视频',
+    en: 'mtime.com',
+    desc: '国内知名电影社区的视频频道，预告片、幕后花絮及影评人视频内容。',
+    cat: '电影/艺术',
+    region: '国内',
+    url: 'https://www.mtime.com/video'
+  },
+  {
+    id: 181,
+    icon: '🎞️',
+    name: 'Plex',
+    en: 'plex.tv',
+    desc: '媒体服务器+免费流媒体平台，数千部免费电影和剧集，广告支持。',
+    cat: '电影/艺术',
+    region: '海外',
+    url: 'https://www.plex.tv/watch-free'
+  },
+  {
+    id: 182,
+    icon: '🌟',
+    name: 'Shudder',
+    en: 'shudder.com',
+    desc: 'AMC旗下恐怖片专属流媒体，独家恐怖、惊悚、超自然题材内容。',
+    cat: '电影/艺术',
+    region: '海外',
+    url: 'https://www.shudder.com'
+  },
+  {
+    id: 183,
+    icon: '🎭',
+    name: 'BritBox',
+    en: 'britbox.com',
+    desc: 'BBC与ITV联合打造的英剧流媒体，英国经典剧集及新剧，英剧迷必备。',
+    cat: '电影/艺术',
+    region: '海外',
+    url: 'https://www.britbox.com'
+  },
+  {
+    id: 184,
+    icon: '🌺',
+    name: 'Acorn TV',
+    en: 'acorn.tv',
+    desc: '专注英国及英联邦国家影视内容的流媒体，英剧、澳剧、爱尔兰剧集。',
+    cat: '电影/艺术',
+    region: '海外',
+    url: 'https://acorn.tv'
+  },
+  // 科技/创作（新增）
+  {
+    id: 185,
+    icon: '🔧',
+    name: 'freeCodeCamp',
+    en: 'freecodecamp.org',
+    desc: '免费编程学习平台，YouTube频道拥有数百小时完整编程课程，完全免费。',
+    cat: '科技/创作',
+    region: '海外',
+    url: 'https://www.freecodecamp.org/news/watch-videos'
+  },
+  {
+    id: 186,
+    icon: '🖥️',
+    name: 'Fireship',
+    en: 'fireship.io',
+    desc: '以100秒系列视频著称的编程教育频道，快速讲解技术概念，开发者必看。',
+    cat: '科技/创作',
+    region: '海外',
+    url: 'https://fireship.io'
+  },
+  {
+    id: 187,
+    icon: '🎨',
+    name: 'Domestika',
+    en: 'domestika.org',
+    desc: '西班牙创意课程平台，设计、插画、摄影、手工艺等课程，拉美用户众多。',
+    cat: '科技/创作',
+    region: '海外',
+    url: 'https://www.domestika.org'
+  },
+  {
+    id: 188,
+    icon: '📹',
+    name: '站酷视频',
+    en: 'zcool.com.cn',
+    desc: '国内设计师社区站酷旗下视频，设计教程、创意分享及行业资讯内容。',
+    cat: '科技/创作',
+    region: '国内',
+    url: 'https://www.zcool.com.cn/video'
+  },
+  {
+    id: 189,
+    icon: '🎬',
+    name: '虎课网',
+    en: 'huke88.com',
+    desc: '国内设计学习平台，PS、AI、C4D等设计软件教程，实战案例丰富。',
+    cat: '科技/创作',
+    region: '国内',
+    url: 'https://huke88.com'
+  },
+  // 免费电视（新增）
+  {
+    id: 190,
+    icon: '🇩🇪',
+    name: 'ZDF Mediathek',
+    en: 'zdf.de',
+    desc: '德国第二电视台媒体库，德语新闻、纪录片及娱乐节目，免费在线观看。',
+    cat: '免费电视',
+    region: '海外',
+    url: 'https://www.zdf.de/serien'
+  },
+  {
+    id: 191,
+    icon: '🇫🇷',
+    name: 'France.tv',
+    en: 'france.tv',
+    desc: '法国公共电视台流媒体，法语新闻、文化节目及纪录片，免费观看。',
+    cat: '免费电视',
+    region: '海外',
+    url: 'https://www.france.tv'
+  },
+  {
+    id: 192,
+    icon: '🇦🇺',
+    name: 'ABC iview',
+    en: 'iview.abc.net.au',
+    desc: '澳大利亚广播公司免费流媒体，澳洲新闻、纪录片及本土剧集。',
+    cat: '免费电视',
+    region: '海外',
+    url: 'https://iview.abc.net.au'
+  },
+  {
+    id: 193,
+    icon: '🇳🇿',
+    name: 'TVNZ+',
+    en: 'tvnz.co.nz',
+    desc: '新西兰国家电视台免费流媒体，本土新闻、剧集及国际引进内容。',
+    cat: '免费电视',
+    region: '海外',
+    url: 'https://www.tvnz.co.nz/shows'
+  },
+  {
+    id: 194,
+    icon: '📺',
+    name: '湖南卫视官网',
+    en: 'hunantv.com',
+    desc: '湖南广播电视台官方平台，热门综艺、电视剧直播与点播，芒果TV前身。',
+    cat: '免费电视',
+    region: '国内',
+    url: 'https://www.hunantv.com'
+  },
+  // 旅行/美食（新增）
+  {
+    id: 195,
+    icon: '🍱',
+    name: '美食台',
+    en: 'meishitai.com',
+    desc: '国内专注美食内容的视频平台，家常菜、烘焙、餐厅探店视频丰富。',
+    cat: '旅行/美食',
+    region: '国内',
+    url: 'https://www.meishitai.com'
+  },
+  {
+    id: 196,
+    icon: '🌏',
+    name: '穷游网视频',
+    en: 'qyer.com',
+    desc: '穷游旅行社区的视频内容，背包客旅行攻略、目的地实拍及旅行vlog。',
+    cat: '旅行/美食',
+    region: '国内',
+    url: 'https://www.qyer.com/video'
+  },
+  {
+    id: 197,
+    icon: '🍕',
+    name: 'Bon Appétit',
+    en: 'bonappetit.com/video',
+    desc: '美国顶级美食媒体视频频道，专业厨师教学、食材探索及餐厅文化。',
+    cat: '旅行/美食',
+    region: '海外',
+    url: 'https://www.bonappetit.com/video'
+  },
+  {
+    id: 198,
+    icon: '✈️',
+    name: 'Condé Nast Traveler',
+    en: 'cntraveler.com',
+    desc: '顶级旅行媒体视频频道，全球最美目的地、奢华酒店及旅行生活方式。',
+    cat: '旅行/美食',
+    region: '海外',
+    url: 'https://www.cntraveler.com/video'
+  },
+  // VR/360°（新增）
+  {
+    id: 199,
+    icon: '🥽',
+    name: 'Within VR',
+    en: 'with.in',
+    desc: '专注VR叙事内容的平台，获奖VR短片及沉浸式体验，支持多种VR设备。',
+    cat: 'VR/360°',
+    region: '海外',
+    url: 'https://with.in'
+  },
+  {
+    id: 200,
+    icon: '🌐',
+    name: 'Littlstar',
+    en: 'littlstar.com',
+    desc: 'VR及360°视频平台，支持PlayStation VR、Oculus等主流设备，内容多元。',
+    cat: 'VR/360°',
+    region: '海外',
+    url: 'https://littlstar.com'
+  },
+  // 垂直/特色（新增）
+  {
+    id: 201,
+    icon: '🏋️',
+    name: 'Peloton',
+    en: 'onepeloton.com',
+    desc: '美国健身流媒体平台，直播+点播健身课程，骑行、跑步、瑜伽全覆盖。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.onepeloton.com'
+  },
+  {
+    id: 202,
+    icon: '🧘',
+    name: 'Gaia',
+    en: 'gaia.com',
+    desc: '专注意识扩展内容的流媒体，瑜伽、冥想、灵性探索及另类纪录片。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.gaia.com'
+  },
+  {
+    id: 203,
+    icon: '🎮',
+    name: 'IGN Video',
+    en: 'ign.com/videos',
+    desc: '全球最大游戏媒体IGN的视频频道，游戏评测、预告片及电竞赛事内容。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.ign.com/videos'
+  },
+  {
+    id: 204,
+    icon: '🎮',
+    name: '游民星空视频',
+    en: 'gamersky.com',
+    desc: '国内知名游戏媒体的视频频道，游戏评测、攻略及电竞赛事内容丰富。',
+    cat: '垂直/特色',
+    region: '国内',
+    url: 'https://www.gamersky.com/video'
+  },
+  {
+    id: 205,
+    icon: '🚗',
+    name: 'Motor Trend',
+    en: 'motortrend.com',
+    desc: '美国顶级汽车媒体流媒体，汽车评测、赛车比赛及汽车文化纪录片。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.motortrend.com/plus'
+  },
+  {
+    id: 206,
+    icon: '🚗',
+    name: '汽车之家视频',
+    en: 'autohome.com.cn',
+    desc: '国内最大汽车媒体的视频频道，新车评测、试驾体验及汽车资讯内容。',
+    cat: '垂直/特色',
+    region: '国内',
+    url: 'https://www.autohome.com.cn/video'
+  },
+  {
+    id: 207,
+    icon: '🏠',
+    name: 'HGTV',
+    en: 'hgtv.com',
+    desc: '美国家居改造频道，房屋翻新、室内设计及房产节目，家居爱好者必看。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.hgtv.com/video'
+  },
+  {
+    id: 208,
+    icon: '🌿',
+    name: '绿色和平视频',
+    en: 'greenpeace.org',
+    desc: '国际环保组织绿色和平的视频内容，环境纪录片及气候变化议题深度报道。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.greenpeace.org/international/video'
+  },
+  {
+    id: 209,
+    icon: '🔭',
+    name: 'NASA Video',
+    en: 'nasa.gov/multimedia/videogallery',
+    desc: 'NASA官方视频库，太空探索、火箭发射及宇宙科普内容，完全免费。',
+    cat: '垂直/特色',
+    region: '海外',
+    url: 'https://www.nasa.gov/multimedia/videogallery'
+  },
+  {
+    id: 210,
+    icon: '🎭',
+    name: '一条视频',
+    en: 'yicai.com',
+    desc: '国内高品质生活方式视频媒体，美食、设计、艺术及人物故事，调性精致。',
+    cat: '垂直/特色',
+    region: '国内',
+    url: 'https://www.yicai.com/video'
   }
 ]
 
@@ -1149,12 +2151,10 @@ export default [
 
       let filteredData = videosData
 
-      // 按分类过滤
       if (category && category !== '全部') {
         filteredData = filteredData.filter((item) => item.cat === category)
       }
 
-      // 按关键词过滤
       if (keyword) {
         const lowerKeyword = keyword.toLowerCase()
         filteredData = filteredData.filter(
@@ -1167,7 +2167,6 @@ export default [
         )
       }
 
-      // 分页
       const total = filteredData.length
       const start = (page - 1) * pageSize
       const list = filteredData.slice(start, start + pageSize)
@@ -1175,13 +2174,7 @@ export default [
       return {
         code: 200,
         message: 'success',
-        data: {
-          list,
-          total,
-          page,
-          pageSize,
-          totalPages: Math.ceil(total / pageSize)
-        }
+        data: { list, total, page, pageSize, totalPages: Math.ceil(total / pageSize) }
       }
     }
   },
